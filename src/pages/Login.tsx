@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import api from '../lib/api'
-import { FaHandSparkles } from 'react-icons/fa6'
+import iconSrc from '../../icons/icon16.png'
 
 export default function Login() {
   const [tab, setTab] = useState<'login' | 'register'>('login')
@@ -34,8 +34,8 @@ export default function Login() {
 
         {/* Logo */}
         <div className="text-center mb-8">
-          <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl mb-4" style={{background:'var(--lime)'}}>
-            <span className="text-xl"><FaHandSparkles /></span>
+          <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl mb-4" style={{background:'var(--lime)', overflow: 'hidden'}}>
+            <img src={iconSrc} alt="OyeComoVa" style={{width: 24, height: 24}} />
           </div>
           <h1 className="font-display text-2xl font-extrabold tracking-tight">OyeComoVa</h1>
           <p className="text-sm mt-1" style={{color:'var(--muted)'}}>Recupera el control de tu tiempo digital</p>
